@@ -23,6 +23,11 @@ export const business = {
 export const fullAddress = `${business.address.street} ${business.address.suite}, ${business.address.city}, ${business.address.region} ${business.address.postalCode}`;
 
 export const phoneHref = `tel:${business.phone.e164}`;
+
+// WhatsApp booking. Number is digits only (country code first, no + or spaces) for wa.me links.
+export const whatsapp = { display: '+1 (936) 758-1151', digits: '19367581151' };
+export const whatsappMessage = `Hi ${business.name}! I'd like to book a tattoo appointment. Here's my idea: `;
+export const whatsappHref = `https://wa.me/${whatsapp.digits}?text=${encodeURIComponent(whatsappMessage)}`;
 export const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`;
 
 const h = (hrs) => hrs * 60;

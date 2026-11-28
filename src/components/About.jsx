@@ -13,7 +13,7 @@ export default function About() {
             The shop is open Tuesday through Sunday and closed on Mondays.
           </p>
           <p>
-            Moss &amp; Ink is a place to bring your own ideas. Browse the work below, then call the shop to talk about yours.
+            Moss &amp; Ink is a place to bring your own ideas. Browse the work below, then message the shop on WhatsApp to talk about yours.
           </p>
         </Reveal>
 

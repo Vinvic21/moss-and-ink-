@@ -15,12 +15,12 @@ const services = [
   {
     Icon: Palette,
     title: 'Color work',
-    text: 'Color can be added to a design. Ask about it when you call.',
+    text: 'Color can be added to a design. Ask about it when you message the shop.',
   },
   {
     Icon: Gem,
     title: 'Piercings',
-    text: 'Piercings are offered on select days by a guest piercer. Call to check current availability.',
+    text: 'Piercings are offered on select days by a guest piercer. Message the shop to check current availability.',
   },
 ];
 
@@ -30,7 +30,7 @@ export default function Services() {
       <div className="container">
         <Reveal>
           <h2 id="services-title" className="h2">What we do</h2>
-          <p className="lede">Call the shop to ask about any of these or to plan your piece.</p>
+          <p className="lede">Message the shop on WhatsApp to ask about any of these or to plan your piece.</p>
         </Reveal>
         <ul className="services__grid">
           {services.map(({ Icon, title, text }, i) => (

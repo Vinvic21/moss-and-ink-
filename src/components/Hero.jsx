@@ -1,5 +1,6 @@
-import { Phone, Navigation } from 'lucide-react';
-import { directionsUrl, phoneHref } from '../data/businessInfo.js';
+import { Navigation } from 'lucide-react';
+import { directionsUrl, whatsappHref } from '../data/businessInfo.js';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 import { gallery } from '../data/gallery.js';
 import logo from '../assets/logo.webp';
 import StatusChip from './StatusChip.jsx';
@@ -23,9 +24,10 @@ export default function Hero() {
             A tattoo shop in Benton, Arkansas. Bring your idea and we&rsquo;ll make sure it works at the size you want.
           </p>
           <div className="hero__actions pop" style={{ '--i': 4 }}>
-            <a className="btn btn--lime" href={phoneHref}>
-              <Phone size={20} aria-hidden="true" />
-              Call the shop
+            <a className="btn btn--lime" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+              <WhatsAppIcon size={20} />
+              Book on WhatsApp
+              <span className="sr-only"> (opens in a new tab)</span>
             </a>
             <a className="btn btn--clay" href={directionsUrl} target="_blank" rel="noopener noreferrer">
               <Navigation size={20} aria-hidden="true" />

@@ -6,6 +6,7 @@ import Services from './components/Services.jsx';
 import Gallery from './components/Gallery.jsx';
 import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
+import FloatingWhatsApp from './components/FloatingWhatsApp.jsx';
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Visit />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </>
   );
 }

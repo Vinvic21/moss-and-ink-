@@ -1,5 +1,6 @@
-import { Phone, Navigation, MapPin, Car } from 'lucide-react';
-import { business, hours, fullAddress, phoneHref, directionsUrl } from '../data/businessInfo.js';
+import { Navigation, MapPin, Car } from 'lucide-react';
+import { business, hours, fullAddress, phoneHref, whatsappHref, directionsUrl } from '../data/businessInfo.js';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 import { formatRange } from '../utils/hours.js';
 import { useOpenStatus } from '../hooks/useOpenStatus.js';
 import StatusChip from './StatusChip.jsx';
@@ -54,13 +55,14 @@ export default function Visit() {
               </span>
             </address>
             <p className="find__phone">
-              Questions or bookings? Call{' '}
+              Ready to book? Message the shop on WhatsApp. For other questions, call{' '}
               <a href={phoneHref}>{business.phone.display}</a>.
             </p>
             <div className="find__actions">
-              <a className="btn btn--lime" href={phoneHref}>
-                <Phone size={20} aria-hidden="true" />
-                Call the shop
+              <a className="btn btn--lime" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+                <WhatsAppIcon size={20} />
+                Book on WhatsApp
+                <span className="sr-only"> (opens in a new tab)</span>
               </a>
               <a className="btn btn--ghost" href={directionsUrl} target="_blank" rel="noopener noreferrer" aria-label={`Get directions to ${fullAddress} (opens in a new tab)`}>
                 <Navigation size={20} aria-hidden="true" />
