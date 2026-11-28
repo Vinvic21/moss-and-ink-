@@ -399,3 +399,11 @@ address { font-style: normal; }
 .wa-float:hover { transform: translateY(-3px) scale(1.06); }
 .wa-float:active { transform: scale(0.96); }
 .wa-float:focus-visible { outline-color: var(--moss-dark); outline-offset: 4px; }
+
+/* WhatsApp-green booking button */
+.btn--wa {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(160deg, #2bd96b, #1faa55 55%, #128c4a);
+  box-shadow: 0 10px 22px rgba(18, 140, 74, 0.38), inset 0 -4px 8px rgba(0, 0, 0, 0.18), inset 0 4px 8px rgba(255, 255, 255, 0.35);
+}

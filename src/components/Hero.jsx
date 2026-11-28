@@ -24,7 +24,7 @@ export default function Hero() {
             A tattoo shop in Benton, Arkansas. Bring your idea and we&rsquo;ll make sure it works at the size you want.
           </p>
           <div className="hero__actions pop" style={{ '--i': 4 }}>
-            <a className="btn btn--lime" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+            <a className="btn btn--wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
               <WhatsAppIcon size={20} />
               Book on WhatsApp
               <span className="sr-only"> (opens in a new tab)</span>

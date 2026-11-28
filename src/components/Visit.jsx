@@ -59,7 +59,7 @@ export default function Visit() {
               <a href={phoneHref}>{business.phone.display}</a>.
             </p>
             <div className="find__actions">
-              <a className="btn btn--lime" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn--wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
                 <WhatsAppIcon size={20} />
                 Book on WhatsApp
                 <span className="sr-only"> (opens in a new tab)</span>

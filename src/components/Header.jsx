@@ -39,7 +39,7 @@ export default function Header() {
         </nav>
 
         <div className="nav__actions">
-          <a className="btn btn--lime btn--sm" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+          <a className="btn btn--wa btn--sm" href={whatsappHref} target="_blank" rel="noopener noreferrer">
             <WhatsAppIcon size={18} />
             <span>Book</span>
             <span className="sr-only"> on WhatsApp (opens in a new tab)</span>
